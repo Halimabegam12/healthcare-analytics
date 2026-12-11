@@ -47,6 +47,7 @@ A 3-page Power BI dashboard:
 1. **Overview:** KPI cards, slicers, billing by condition, monthly admissions, billing by insurer, patients by age group
 2. **Patient and clinical analysis:** age group vs condition, gender split, test results, medication usage, test result and emergency admission KPIs
 3. **Billing and operations**
+![Dashboard overview](dashboard/dashboard_overview.png)
 
 Open `dashboard/Healthcare_dashboard.pdf` for a quick preview, or the `.pbix` file in Power BI Desktop.
 
